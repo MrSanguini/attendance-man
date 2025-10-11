@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create account — Attendance</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<!-- theme-student or theme-faculty -->
+<body class="theme-faculty">
+  <main class="auth auth--center calm-bg">
+    <section class="auth__form" aria-label="Sign up form">
+      <div class="card card--wide fade-up" role="region" aria-labelledby="signup-title">
+        <img src="assets/Ashesi_University_Logo.webp" alt="Company logo" class="logo logo--small" />
+        <h1 id="signup-title" class="card__title">Create your account</h1>
+
+        <form action="#" method="post" class="form" novalidate>
+          <div class="grid grid--2">
+            <div class="field">
+              <label for="firstName">First name</label>
+              <input id="firstName" name="firstName" type="text" autocomplete="given-name" required />
+            </div>
+            <div class="field">
+              <label for="lastName">Last name</label>
+              <input id="lastName" name="lastName" type="text" autocomplete="family-name" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" required />
+          </div>
+
+          <div class="grid grid--2">
+            <div class="field">
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" autocomplete="new-password" required />
+              <small class="help-text">8+ chars, mix of letters & numbers.</small>
+            </div>
+            <div class="field">
+              <label for="confirm">Confirm password</label>
+              <input id="confirm" name="confirm" type="password" autocomplete="new-password" required />
+            </div>
+          </div>
+
+          <fieldset class="field" aria-describedby="role-help">
+            <legend>Role</legend>
+
+            <label class="radio">
+              <input type="radio" name="role" value="student" checked />
+              <span>Student</span>
+            </label>
+            <label class="radio">
+              <input type="radio" name="role" value="faculty" />
+              <span>Faculty</span>
+            </label>
+            <small id="role-help" class="help-text">Choose how you'll use the dashboard.</small>
+          </fieldset>
+
+          <button type="submit" class="btn btn--primary">Create account</button>
+
+          <p class="meta">
+            Already have an account?
+            <a class="link" href="index.html">Sign in</a>
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

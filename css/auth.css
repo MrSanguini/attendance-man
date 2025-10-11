@@ -1,0 +1,84 @@
+/* Auth Layouts */
+.auth {
+  min-height: 100dvh; /* For mobile browser UI resize */
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.auth--split {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+}
+
+.auth__brand {
+  position: relative;
+  color: #fff;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  display: grid;
+  grid-template-rows: 1fr auto;
+}
+.brand__content { max-width: 520px; }
+.brand__title { font-size: clamp(2rem, 4vw, 3rem); color: #fff; }
+.brand__tag { color: #fff; opacity: .9; font-size: clamp(1rem, 1.8vw, 1.125rem); }
+.brand__footer { opacity: .8; }
+
+.logo { width: clamp(44px, 10vw, 64px); height: auto; }
+.logo--small { width: clamp(36px, 8vw, 48px); }
+
+.auth__form {
+  display: grid; place-items: center;
+  padding: clamp(1rem, 4vw, 3rem);
+}
+.auth__form .card { width: min(560px, 92vw); }
+
+.auth--center {
+  padding: clamp(1rem, 3vw, 2rem);
+  display: grid;
+  place-items: center;
+}
+
+/* Animated Backgrounds */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes calmFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Student: crimson to teal */
+.dynamic-bg {
+  background: linear-gradient(135deg, #923D41, var(--accent));
+  background-size: 200% 200%;
+  animation: gradientShift 12s ease infinite;
+}
+
+/* Faculty: crimson to indigo */
+.calm-bg {
+  background: linear-gradient(120deg, #923D41, var(--accent));
+  background-size: 220% 220%;
+  animation: calmFlow 18s ease-in-out infinite;
+}
+
+/* Reduce background animation on mobile & for reduced motion */
+@media (max-width: 480px) {
+  .dynamic-bg, .calm-bg { animation: none; background-position: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dynamic-bg, .calm-bg { animation: none; }
+}
+
+/* Split Responsive Collapse */
+@media (max-width: 980px) {
+  .auth--split {
+    grid-template-columns: 1fr;
+  }
+  .auth__brand {
+    min-height: 36vh;
+    display: grid;
+    place-items: end start;
+  }
+}

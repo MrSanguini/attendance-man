@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign in — Attendance</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<!-- theme-student or theme-faculty -->
+<body class="theme-student">
+  <main class="auth auth--split">
+
+    <section class="auth__brand dynamic-bg" aria-label="Brand introduction">
+      <div class="brand__content">
+        <img src="assets/Ashesi_University_Logo.webp" alt="Company logo" class="logo" />
+        <h1 class="brand__title">Welcome back</h1>
+        <p class="brand__tag">Smarter attendance, simpler classes.</p>
+      </div>
+      <footer class="brand__footer">
+        <small>© <span id="year"></span> Ashesi University</small>
+      </footer>
+    </section>
+
+    <!-- Form Box -->
+    <section class="auth__form" aria-label="Login form">
+      <div class="card fade-up" role="region" aria-labelledby="login-title">
+        <h2 id="login-title" class="card__title">Sign in</h2>
+
+        <form action="#" method="post" class="form" novalidate>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="username"
+                   required aria-describedby="email-help" />
+            <small id="email-help" class="help-text">Use your school or work email.</small>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password"
+                   required aria-describedby="password-help" />
+            <small id="password-help" class="help-text">Minimum 8 characters.</small>
+          </div>
+
+          <div class="field field--inline">
+            <label class="checkbox">
+              <input type="checkbox" name="remember" />
+              <span>Remember me</span>
+            </label>
+            <a class="link" href="#" aria-label="Forgot your password? Reset it">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn btn--primary">Sign in</button>
+
+          <p class="meta">
+            New here?
+            <a class="link" href="signup.html">Create an account</a>
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
